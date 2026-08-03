@@ -60,7 +60,7 @@ class PortfolioController extends Controller
                     'institution' => 'Global Institute',
                     'period' => '2022 - 2026',
                     'major' => 'Teknik Informatika',
-                    'details' => 'IPK: 3,78 / 4,00 | Lulus Sidang Skripsi'
+                    'details' => 'IPK: 3,78 / 4,00 | Telah Menyelesaikan Sidang Skripsi'
                 ],
                 [
                     'institution' => 'SMK Bina Am Ma\'mur',
