@@ -51,6 +51,8 @@ class PortfolioController extends Controller
                 asset('images/photo3.png'), // Foto jas hitam
             ],
             'socials' => [
+                'whatsapp' => 'https://wa.me/6287786720942',
+                'phone' => '087786720942',
                 'github' => 'https://github.com/Vacez',
                 'linkedin' => 'https://linkedin.com/in/aceva-arie-sadewa',
                 'email' => 'mailto:acevaariesadewa@gmail.com',
